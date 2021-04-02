@@ -1,5 +1,3 @@
-# AWS Marketplace guide
-
 This page describes how to get started with the tidre-demo application from the AWS Marketplace.
 
 Start by launching an instance based on the tidre-demo AMI and login to the instance using the `centos` username.
